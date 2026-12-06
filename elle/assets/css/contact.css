@@ -1,0 +1,582 @@
+/* =========================================
+   ÉLLE - CONTACT US CSS
+   ========================================= */
+
+
+/* =========================================
+   CONTACT HERO
+   ========================================= */
+
+.contact-hero {
+    min-height: 650px;
+
+    margin-top: 70px;
+
+    padding: 110px 7% 80px;
+
+    background: #fdfaf8;
+
+    display: grid;
+
+    grid-template-columns: 3fr 1fr;
+
+    align-items: end;
+
+    border-bottom: 2px solid #080808;
+}
+
+.contact-hero-left {
+    max-width: 1000px;
+}
+
+.contact-label {
+    color: #ff1493;
+
+    font-size: 10px;
+
+    font-weight: 900;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 35px;
+}
+
+.contact-hero h1 {
+    font-size: clamp(90px, 15vw, 220px);
+
+    line-height: 0.72;
+
+    letter-spacing: -12px;
+
+    font-weight: 900;
+
+    margin-bottom: 55px;
+}
+
+.contact-hero h1 span {
+    color: #ff1493;
+
+    text-shadow:
+        5px 5px 0 #080808;
+}
+
+.contact-intro {
+    max-width: 470px;
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+    color: #444444;
+}
+
+.contact-hero-right {
+    align-self: start;
+
+    text-align: right;
+}
+
+.contact-number {
+    font-family: monospace;
+
+    font-size: 80px;
+
+    font-weight: 900;
+
+    line-height: 1;
+
+    color: #080808;
+}
+
+.contact-hero-right p {
+    margin-top: 15px;
+
+    font-size: 8px;
+
+    font-weight: 900;
+
+    letter-spacing: 2px;
+
+    color: #888888;
+}
+
+
+/* =========================================
+   CONTACT INFORMATION
+   ========================================= */
+
+.contact-info-section {
+    padding: 120px 7%;
+
+    background: #ffffff;
+}
+
+.contact-info-heading {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: end;
+
+    margin-bottom: 70px;
+}
+
+.contact-info-heading h2 {
+    font-size: clamp(60px, 9vw, 120px);
+
+    line-height: 0.78;
+
+    letter-spacing: -7px;
+
+    font-weight: 900;
+}
+
+.contact-info-heading h2 span {
+    color: #ff1493;
+}
+
+.contact-info-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    border-top: 2px solid #080808;
+}
+
+.contact-info-card {
+    min-height: 320px;
+
+    padding: 30px;
+
+    border-right: 1px solid #cccccc;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+}
+
+.contact-info-card:last-child {
+    border-right: none;
+}
+
+.contact-card-number {
+    font-family: monospace;
+
+    font-size: 10px;
+
+    color: #888888;
+
+    margin-bottom: 45px;
+}
+
+.contact-info-card h3 {
+    font-size: 25px;
+
+    font-weight: 900;
+
+    letter-spacing: -1px;
+
+    margin-bottom: 20px;
+}
+
+.contact-info-card p {
+    max-width: 280px;
+
+    color: #555555;
+
+    font-size: 12px;
+
+    line-height: 1.7;
+
+    margin-bottom: 25px;
+}
+
+.contact-info-card a {
+    margin-top: auto;
+
+    color: #ff1493;
+
+    border-bottom: 2px solid #ff1493;
+
+    padding-bottom: 5px;
+
+    font-size: 9px;
+
+    font-weight: 900;
+
+    letter-spacing: 1px;
+
+    transition: 0.2s;
+}
+
+.contact-info-card a:hover {
+    color: #080808;
+
+    border-color: #080808;
+}
+
+.contact-card-note {
+    margin-top: auto;
+
+    max-width: 230px;
+
+    color: #888888;
+
+    font-size: 8px;
+
+    line-height: 1.6;
+
+    font-weight: 900;
+
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   CONTACT FORM
+   ========================================= */
+
+.contact-form-section {
+    padding: 120px 7%;
+
+    background: #080808;
+
+    color: #ffffff;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1.4fr;
+
+    gap: 100px;
+}
+
+.contact-form-heading {
+    position: sticky;
+
+    top: 100px;
+
+    height: fit-content;
+}
+
+.contact-form-heading .section-label {
+    color: #ff1493;
+}
+
+.contact-form-heading h2 {
+    font-size: clamp(65px, 9vw, 120px);
+
+    line-height: 0.78;
+
+    letter-spacing: -7px;
+
+    font-weight: 900;
+
+    margin-bottom: 35px;
+}
+
+.contact-form-heading h2 span {
+    color: #ff1493;
+}
+
+.contact-form-heading > p:last-child {
+    max-width: 350px;
+
+    color: #aaaaaa;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+}
+
+
+/* FORM */
+
+#contactForm {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 28px;
+}
+
+.form-row {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+.form-group label {
+    color: #ff1493;
+
+    font-size: 9px;
+
+    font-weight: 900;
+
+    letter-spacing: 2px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+
+    padding: 18px;
+
+    border: 1px solid #555555;
+
+    background: #111111;
+
+    color: #ffffff;
+
+    outline: none;
+
+    font-size: 10px;
+
+    letter-spacing: 1px;
+
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #ff1493;
+}
+
+.form-group select {
+    cursor: pointer;
+}
+
+.form-group select option {
+    background: #111111;
+
+    color: #ffffff;
+}
+
+
+/* SUBMIT */
+
+.contact-submit {
+    width: 100%;
+
+    padding: 20px;
+
+    border: 2px solid #ff1493;
+
+    background: #ff1493;
+
+    color: #ffffff;
+
+    font-size: 10px;
+
+    font-weight: 900;
+
+    letter-spacing: 2px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.contact-submit:hover {
+    background: #ffffff;
+
+    color: #080808;
+
+    border-color: #ffffff;
+}
+
+
+/* =========================================
+   BIG STATEMENT
+   ========================================= */
+
+.contact-statement {
+    min-height: 600px;
+
+    padding: 100px 7%;
+
+    background: #ff1493;
+
+    color: #ffffff;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+}
+
+.contact-statement p {
+    font-size: 9px;
+
+    font-weight: 900;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 45px;
+}
+
+.contact-statement h2 {
+    font-size: clamp(65px, 11vw, 160px);
+
+    line-height: 0.78;
+
+    letter-spacing: -8px;
+
+    font-weight: 900;
+}
+
+.contact-statement h2 span {
+    color: #080808;
+}
+
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+
+@media (max-width: 900px) {
+
+    .contact-hero {
+        grid-template-columns: 1fr;
+
+        min-height: 600px;
+
+        padding: 90px 7% 70px;
+    }
+
+    .contact-hero h1 {
+        font-size: 100px;
+
+        letter-spacing: -7px;
+    }
+
+    .contact-hero-right {
+        display: flex;
+
+        justify-content: space-between;
+
+        align-items: center;
+
+        margin-top: 50px;
+
+        text-align: left;
+    }
+
+    .contact-number {
+        font-size: 50px;
+    }
+
+    .contact-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-info-card {
+        border-right: none;
+
+        border-bottom: 1px solid #cccccc;
+    }
+
+    .contact-info-card:last-child {
+        border-bottom: none;
+    }
+
+    .contact-form-section {
+        grid-template-columns: 1fr;
+
+        gap: 60px;
+    }
+
+    .contact-form-heading {
+        position: static;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+   ========================================= */
+
+@media (max-width: 600px) {
+
+    .contact-hero {
+        margin-top: 65px;
+
+        padding: 80px 6% 60px;
+    }
+
+    .contact-hero h1 {
+        font-size: 75px;
+
+        letter-spacing: -5px;
+    }
+
+    .contact-info-section {
+        padding: 80px 6%;
+    }
+
+    .contact-info-heading {
+        display: block;
+    }
+
+    .contact-info-heading h2 {
+        font-size: 65px;
+
+        letter-spacing: -5px;
+    }
+
+    .contact-info-grid {
+        margin-top: 50px;
+    }
+
+    .contact-info-card {
+        padding: 30px 0;
+
+        min-height: 280px;
+    }
+
+    .contact-form-section {
+        padding: 80px 6%;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form-heading h2 {
+        font-size: 65px;
+
+        letter-spacing: -5px;
+    }
+
+    .contact-statement {
+        min-height: 450px;
+
+        padding: 70px 6%;
+    }
+
+    .contact-statement h2 {
+        font-size: 65px;
+
+        letter-spacing: -5px;
+    }
+
+}

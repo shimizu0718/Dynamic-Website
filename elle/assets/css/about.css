@@ -1,0 +1,675 @@
+/* =========================================
+   ÉLLE - ABOUT US CSS
+   ========================================= */
+
+
+/* =========================================
+   ABOUT HERO
+   ========================================= */
+
+.about-hero {
+    min-height: 100vh;
+    padding: 150px 7% 70px;
+    background: #080808;
+    color: #ffffff;
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+/* Background grid */
+
+.about-hero-grid {
+    position: absolute;
+    inset: 0;
+
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.05) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0.05) 1px,
+            transparent 1px
+        );
+
+    background-size: 55px 55px;
+
+    pointer-events: none;
+}
+
+
+/* Small label */
+
+.about-small {
+    position: relative;
+    z-index: 2;
+
+    color: #ff1493;
+
+    font-size: 11px;
+    font-weight: 900;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 25px;
+}
+
+
+/* Main heading */
+
+.about-hero h1 {
+    position: relative;
+    z-index: 2;
+
+    margin: 0;
+
+    font-size: clamp(70px, 13vw, 190px);
+
+    line-height: 0.78;
+
+    letter-spacing: -10px;
+
+    font-weight: 900;
+}
+
+.about-hero h1 span {
+    color: #ff1493;
+}
+
+
+/* Hero description */
+
+.about-hero-text {
+    position: relative;
+    z-index: 2;
+
+    max-width: 600px;
+
+    margin-top: 45px;
+
+    font-size: 16px;
+
+    line-height: 1.7;
+
+    color: #cccccc;
+}
+
+
+/* Hero bottom text */
+
+.about-hero-number {
+    position: absolute;
+
+    right: 6%;
+    bottom: 40px;
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+    color: #777777;
+}
+
+
+/* =========================================
+   OUR STORY
+   ========================================= */
+
+.story-section {
+    padding: 120px 7%;
+
+    background: #ffffff;
+
+    display: grid;
+
+    grid-template-columns: 0.8fr 1.2fr;
+
+    gap: 90px;
+}
+
+
+/* Story label */
+
+.story-label {
+    color: #ff1493;
+
+    font-size: 10px;
+
+    font-weight: 900;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 20px;
+}
+
+
+/* Story title */
+
+.story-title {
+    font-size: clamp(45px, 7vw, 90px);
+
+    line-height: 0.85;
+
+    letter-spacing: -6px;
+
+    font-weight: 900;
+}
+
+
+/* Story content */
+
+.story-content {
+    padding-top: 10px;
+}
+
+.story-content h2 {
+    font-size: 35px;
+
+    line-height: 1;
+
+    margin-bottom: 25px;
+
+    letter-spacing: -2px;
+}
+
+.story-content p {
+    font-size: 15px;
+
+    line-height: 1.8;
+
+    color: #555555;
+
+    margin-bottom: 22px;
+}
+
+
+/* Pink highlight */
+
+.story-highlight {
+    margin-top: 35px;
+
+    padding: 25px;
+
+    background: #ff1493;
+
+    color: #080808;
+
+    font-size: 18px;
+
+    line-height: 1.4;
+
+    font-weight: 900;
+}
+
+
+/* =========================================
+   HOW WE STARTED
+   ========================================= */
+
+.started-section {
+    padding: 110px 7%;
+
+    background: #080808;
+
+    color: #ffffff;
+}
+
+
+/* Top section */
+
+.started-top {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-end;
+
+    gap: 30px;
+
+    margin-bottom: 70px;
+}
+
+
+/* Label */
+
+.started-label {
+    color: #ff1493;
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+    font-weight: 900;
+}
+
+
+/* Heading */
+
+.started-title {
+    font-size: clamp(45px, 7vw, 95px);
+
+    line-height: 0.85;
+
+    letter-spacing: -6px;
+
+    font-weight: 900;
+}
+
+
+/* Description */
+
+.started-description {
+    max-width: 380px;
+
+    color: #aaaaaa;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   TIMELINE
+   ========================================= */
+
+.timeline {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    border-top: 1px solid #444444;
+}
+
+
+.timeline-item {
+    padding: 35px 30px 20px 0;
+
+    border-right: 1px solid #444444;
+
+    margin-right: 30px;
+}
+
+.timeline-item:last-child {
+    border-right: none;
+}
+
+
+/* Timeline number */
+
+.timeline-number {
+    color: #ff1493;
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+
+    font-weight: 900;
+
+    margin-bottom: 30px;
+}
+
+
+/* Timeline heading */
+
+.timeline-item h3 {
+    font-size: 25px;
+
+    margin-bottom: 15px;
+
+    letter-spacing: -1px;
+}
+
+
+/* Timeline paragraph */
+
+.timeline-item p {
+    color: #999999;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   BRAND STATEMENT
+   ========================================= */
+
+.statement-section {
+    min-height: 70vh;
+
+    padding: 100px 7%;
+
+    background: #ff1493;
+
+    color: #080808;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+}
+
+
+.statement-section h2 {
+    max-width: 1100px;
+
+    font-size: clamp(55px, 10vw, 145px);
+
+    line-height: 0.78;
+
+    letter-spacing: -9px;
+
+    font-weight: 900;
+}
+
+
+.statement-section h2 span {
+    color: #ffffff;
+}
+
+
+/* =========================================
+   WHAT WE BELIEVE
+   ========================================= */
+
+.belief-section {
+    padding: 120px 7%;
+
+    background: #f5f5f5;
+}
+
+
+/* Heading */
+
+.belief-heading {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-end;
+
+    margin-bottom: 70px;
+}
+
+
+.belief-heading h2 {
+    font-size: clamp(50px, 7vw, 90px);
+
+    line-height: 0.8;
+
+    letter-spacing: -6px;
+
+    font-weight: 900;
+}
+
+
+.belief-heading p {
+    max-width: 350px;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+    color: #666666;
+}
+
+
+/* =========================================
+   BELIEF CARDS
+   ========================================= */
+
+.belief-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+
+.belief-card {
+    min-height: 300px;
+
+    padding: 30px;
+
+    background: #ffffff;
+
+    border: 2px solid #080808;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: space-between;
+
+    transition: 0.25s;
+}
+
+
+/* Card hover */
+
+.belief-card:hover {
+    background: #080808;
+
+    color: #ffffff;
+
+    transform: translateY(-8px);
+}
+
+
+/* Card number */
+
+.belief-number {
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    color: #ff1493;
+
+    font-weight: 900;
+}
+
+
+/* Card heading */
+
+.belief-card h3 {
+    font-size: 30px;
+
+    letter-spacing: -2px;
+
+    line-height: 1;
+}
+
+
+/* Card paragraph */
+
+.belief-card p {
+    font-size: 13px;
+
+    line-height: 1.6;
+
+    color: #777777;
+}
+
+
+.belief-card:hover p {
+    color: #aaaaaa;
+}
+
+
+/* =========================================
+   FINAL CTA
+   ========================================= */
+
+.about-cta {
+    padding: 100px 7%;
+
+    background: #ffffff;
+
+    border-top: 2px solid #080808;
+
+    text-align: center;
+}
+
+
+/* CTA small text */
+
+.about-cta p {
+    color: #ff1493;
+
+    font-size: 10px;
+
+    letter-spacing: 4px;
+
+    font-weight: 900;
+
+    margin-bottom: 20px;
+}
+
+
+/* CTA heading */
+
+.about-cta h2 {
+    font-size: clamp(50px, 8vw, 110px);
+
+    line-height: 0.8;
+
+    letter-spacing: -7px;
+
+    font-weight: 900;
+
+    margin-bottom: 40px;
+}
+
+
+/* CTA button */
+
+.about-cta a {
+    display: inline-block;
+
+    padding: 17px 35px;
+
+    background: #080808;
+
+    color: #ffffff;
+
+    font-size: 10px;
+
+    font-weight: 900;
+
+    letter-spacing: 2px;
+
+    transition: 0.2s;
+}
+
+
+.about-cta a:hover {
+    background: #ff1493;
+
+    color: #080808;
+}
+
+
+/* =========================================
+   TABLET
+   ========================================= */
+
+@media (max-width: 900px) {
+
+    .story-section {
+        grid-template-columns: 1fr;
+
+        gap: 45px;
+    }
+
+
+    .timeline {
+        grid-template-columns: 1fr;
+    }
+
+
+    .timeline-item {
+        border-right: none;
+
+        border-bottom: 1px solid #444444;
+
+        padding-bottom: 35px;
+
+        margin-right: 0;
+    }
+
+
+    .timeline-item:last-child {
+        border-bottom: none;
+    }
+
+
+    .belief-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .belief-card {
+        min-height: 250px;
+    }
+
+
+    .started-top,
+    .belief-heading {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+   ========================================= */
+
+@media (max-width: 600px) {
+
+    .about-hero {
+        padding-left: 6%;
+
+        padding-right: 6%;
+    }
+
+
+    .about-hero h1 {
+        letter-spacing: -6px;
+    }
+
+
+    .story-section,
+    .started-section,
+    .belief-section,
+    .about-cta {
+        padding-left: 6%;
+
+        padding-right: 6%;
+    }
+
+
+    .statement-section h2 {
+        letter-spacing: -5px;
+    }
+
+
+    .belief-card h3 {
+        font-size: 25px;
+    }
+
+}
